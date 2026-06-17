@@ -1,0 +1,48 @@
+﻿CASE N=100, K=67
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 67
+Total drops: 7
+Total eggs used: 3
+Broken eggs: 2
+Last egg broken (1=yes, 0=no): 0
+
+
+CASE N=100, K=0
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 0
+Total drops: 6
+Total eggs used: 6
+Broken eggs: 6
+Last egg broken (1=yes, 0=no): 1
+
+
+CASE N=100, K=99
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 99
+Total drops: 7
+Total eggs used: 1
+Broken eggs: 1
+Last egg broken (1=yes, 0=no): 1
+
+
+CASE N=100, K=100
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 100
+Total drops: 7
+Total eggs used: 1
+Broken eggs: 0
+Last egg broken (1=yes, 0=no): 0
+
+
+CASE N=1, K=0
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 0
+Total drops: 1
+Total eggs used: 1
+Broken eggs: 1
+Last egg broken (1=yes, 0=no): 1
+
+
+CASE N=1, K=1
+Input the number of floors N: Input the hidden threshold K (0 <= K <= N): Detected threshold: 1
+Total drops: 1
+Total eggs used: 1
+Broken eggs: 0
+Last egg broken (1=yes, 0=no): 0
+
+

@@ -1,0 +1,7 @@
+start 0x00000000
+beq_ok 0x00000074
+bne_ok 0x0000007c
+after_jal 0x00000080
+subroutine 0x00000088
+done 0x00000090
+halt 0x00000098

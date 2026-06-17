@@ -1,0 +1,7 @@
+start 0x00000000
+search_loop 0x00000020
+egg_survives 0x00000040
+egg_breaks 0x00000050
+search_done 0x00000060
+store_results 0x0000006c
+halt 0x00000080
